@@ -62,7 +62,7 @@ export default function About({ language }: AboutProps) {
             <div className="flex flex-col gap-6 items-center justify-center">
                 <ScrollReveal>
                     <div className="w-45 rounded-full overflow-hidden border-2 border-accent">
-                        <img src="/img/mohaddese.jpg" alt="Mohaddese Karimi" />
+                        <img src="/img/mohaddese.JPEG" alt="Mohaddese Karimi" />
                     </div>
                 </ScrollReveal>
                 <ScrollReveal>
