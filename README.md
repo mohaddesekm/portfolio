@@ -185,6 +185,10 @@ If you'd like to connect or discuss a project, feel free to reach out.
 * **GitHub:** [github.com/mohaddesekm](https://github.com/mohaddesekm)
 * **Telegram:** [@mohaddesekm](https://t.me/mohaddesekm)
 
+## CI/CD
+
+This project uses GitHub Actions for continuous integration.
+
 ## 📄 License
 
 This project is personal and created for portfolio purposes.
