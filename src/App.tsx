@@ -55,3 +55,5 @@ export default function App() {
         </main>
     );
 }
+
+const test: number = 'Hi'
