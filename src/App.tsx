@@ -57,3 +57,4 @@ export default function App() {
 }
 
 const test: number = 'Hi'
+console.log(test);
